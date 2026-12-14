@@ -22,7 +22,7 @@ Expand-Archive -Path '.\revit-view-extract-0.1.2-x86_64-pc-windows-msvc.zip' -De
 
 Substitute the backend's configured runtime root if it differs. Preserve an existing plugin folder before replacement, then reopen plugin settings or start a new agent session. No account, MCP server, Node or Python runtime is needed to use a native ZIP.
 
-To install source, use Jaz's Git installer with `cambridgeadvancedsystems/revit-view-extract`, or install the entry from the [official catalog](https://github.com/cambridgeadvancedsystems/jaz-plugins-official). A compatible Rust toolchain and network access for pinned dependencies are needed for the first build. Jaz does not run install hooks or select a native release asset automatically.
+To install source, use Jaz's Git installer with `cambridgeadvancedsystems/revit-view-extract`, or install the entry from the [official catalog](https://github.com/gluonfield/jaz-plugins-official). A compatible Rust toolchain and network access for pinned dependencies are needed for the first build. Jaz does not run install hooks or select a native release asset automatically.
 
 ## Extract and open a model
 
