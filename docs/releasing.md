@@ -34,4 +34,4 @@ Use the target matching the compiled binary. Windows uses `python` and `revit-vi
 
 Publication requires all five native jobs to pass, the checkout to match the tag, and all expected archives and checksums to verify. Existing releases are not overwritten. The workflow does not create repositories, push branches/tags or update the Marketplace.
 
-The official Marketplace uses a local source snapshot under `plugins/revit-view-extract`, preserving the released source, manifests, icon, views, skill and licenses. This makes the icon visible before installation and leaves Cargo source available for the first build. Its catalog policy is `AVAILABLE` with authentication `NONE` and execution `local`.
+The [official Marketplace](https://github.com/gluonfield/jaz-plugins-official) installs this repository at a pinned release commit, with Cargo source for the first build. Its entry keeps a copy of the icon so Jaz shows it before installation. After publishing, set the entry's `sha` to the tag's commit and update its `version` and logo. Its catalog policy is `AVAILABLE` with authentication `NONE` and execution `local`.
